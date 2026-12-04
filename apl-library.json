@@ -1,0 +1,20 @@
+{
+  "name": "ipyvuetify",
+  "package": "ipyvuetify",
+  "version": "1.0.0",
+  "title": "مكتبة ipyvuetify — مكتبة ipyvuetify للغة APL للغة APL",
+  "description": "مكتبة ipyvuetify للغة APL. كلمات عربية للغة APL تلف حزمة ipyvuetify.",
+  "entry": "ipyvuetify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipyvuetify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipyvuetify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipyvuetify"
+}
